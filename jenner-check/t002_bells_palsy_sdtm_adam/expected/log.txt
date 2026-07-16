@@ -1,0 +1,55 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote raw (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dm
+
+
+NOTE: Read 5 rows from raw.
+NOTE: Wrote dm (5 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lb
+
+
+NOTE: Read 5 rows from raw.
+NOTE: Wrote lb (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ae
+
+
+NOTE: Read 5 rows from raw.
+NOTE: Wrote ae (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=lb
+
+NOTE: Read 10 rows from lb.
+NOTE: Wrote lb (10 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA adlb
+
+
+NOTE: Read 10 rows from lb.
+NOTE: Wrote adlb (5 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_arm_sex.spec.json
+NOTE: PROC FREQ statement used.
+

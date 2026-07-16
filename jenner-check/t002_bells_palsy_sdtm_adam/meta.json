@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_bells_palsy_sdtm_adam",
+  "source_file": "bells_palsy/bells_palsy.sas",
+  "source_blob_sha": "d32c1a875180721170c54753fb53f0be5c5b1e9e",
+  "source_commit": "ac5eeb3e5483f45c14a852a3a6ff0eeb46125af1",
+  "notes": "Synthetic Bells Palsy trial (Placebo vs Drug A, 5 subjects) mapped raw -> SDTM (DM/LB/AE) -> ADaM (ADLB with change-from-baseline), run unmodified against its own inline DATALINES. PROC MEANS (age by ARM) and PROC FREQ (ARM by SEX) both execute cleanly with correct row/column counts; output reproduced identically on a second POST."
+}

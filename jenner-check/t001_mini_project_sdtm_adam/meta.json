@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mini_project_sdtm_adam",
+  "source_file": "Clinical_mini_project/mini_project.sas",
+  "source_blob_sha": "43012663a58b058aba50d866c6f0efdcbc65157c",
+  "source_commit": "ac5eeb3e5483f45c14a852a3a6ff0eeb46125af1",
+  "notes": "Full mini clinical trial pipeline (raw -> SDTM -> ADaM -> TLF -> XPT export) for a 5-subject study across DM/VS/LB/AE domains, run unmodified against its own inline DATALINES. PROC MEANS, PROC FREQ, PROC SGPLOT, PROC SQL joins, and PROC COPY (XPT export) all execute. The Systolic BP (VS) analysis dataset ends up with 0 rows because raw_vs used list input (Visit $) for a value containing an embedded space ('Week 4'), which is a real SAS list-input gotcha the author avoided in the parallel raw_lb step by declaring Visit $8.; this is the script's own data-entry issue, faithfully reproduced, not a Jenner defect (confirmed via a standalone diagnostic PROC PRINT)."
+}

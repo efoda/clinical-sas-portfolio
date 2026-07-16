@@ -1,0 +1,143 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw_dm
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote raw_dm (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_vs
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote raw_vs (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_lb
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote raw_lb (15 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA raw_ae
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote raw_ae (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dm
+
+
+NOTE: Read 5 rows from raw_dm.
+NOTE: Wrote dm (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA vs
+
+
+NOTE: Read 15 rows from raw_vs.
+NOTE: Wrote vs (15 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lb
+
+
+NOTE: Read 15 rows from raw_lb.
+NOTE: Wrote lb (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA ae
+
+
+NOTE: Read 4 rows from raw_ae.
+NOTE: Wrote ae (4 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=vs
+
+NOTE: Read 15 rows from vs.
+NOTE: Wrote vs (15 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA advs
+
+
+NOTE: Read 15 rows from vs.
+NOTE: Wrote advs (0 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=lb
+
+NOTE: Read 15 rows from lb.
+NOTE: Wrote lb (15 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA adlb
+
+
+NOTE: Read 15 rows from lb.
+NOTE: Wrote adlb (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA adae
+
+
+NOTE: Read 4 rows from ae.
+NOTE: Wrote adae (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table advs2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table adlb2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table adae2 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+WARNING: No observations in input data
+NOTE: Output dataset vs_summary has 0 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=vs_summary
+
+NOTE: PROC MEANS
+NOTE: Output dataset lb_summary has 9 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=lb_summary
+
+NOTE: PROC PRINT completed: 9 observations printed, 5 variables
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_trtemfl_aesev.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=advs2
+
+WARNING: No observations match WHERE clause.
+NOTE: PROC COPY in=work out=xpt
+
+NOTE: Copying ADVS2 to XPT (0 observations).
+NOTE: Copying ADLB2 to XPT (10 observations).
+NOTE: Copying ADAE2 to XPT (4 observations).
+NOTE: Copying DM to XPT (5 observations).
+NOTE: 4 member(s) copied.
+

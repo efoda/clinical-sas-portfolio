@@ -1,0 +1,46 @@
+                                  Table: Change from Baseline in Systolic BP by Visit
+
+No observations in dataset.
+
+                                  Table: Change from Baseline in Systolic BP by Visit
+
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : chg
+
+        ARM       Visit             N Obs           Mean        Std Dev
+        ---------------------------------------------------------------
+        PBO       Week 4                2      1.0000000      1.4142136
+        PBO       Week 8                2      2.0000000      1.4142136
+        TRT       Week 4                3      5.6666667      4.0414519
+        TRT       Week 8                3      7.0000000      8.0000000
+        ---------------------------------------------------------------
+
+                                    Table: Change from Baseline in Glucose by Visit
+
+TRT   visit   N          Mean        stddev
+             10           4.4   4.993328883
+     Week 4   5           3.8  3.8987177379
+     Week 8   5             5  6.3245553203
+PBO           4           1.5  1.2909944487
+TRT           6  6.3333333333  5.7154760665
+PBO  Week 4   2             1  1.4142135624
+PBO  Week 8   2             2  1.4142135624
+TRT  Week 4   3  5.6666666667  4.0414518843
+TRT  Week 8   3             7             8
+
+                                  Table: Treatment-Emergent Adverse Events by Severity
+
+                                                   The FREQ Procedure
+
+Table of TRTEMFL by AESEV
+
+TRTEMFL |      Mild |  Moderate |      Total
+--------+-----------+-----------+-----------
+Y       |         3 |         1 |          4
+--------+-----------+-----------+-----------
+Total   |         3 |         1 |          4
+
+                                  Table: Treatment-Emergent Adverse Events by Severity
+
+

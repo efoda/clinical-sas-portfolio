@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-07-16T22:05:00Z",
+  "_captured_run_id": "r_23a7dbe8c2c44278bf6daacdad5e51df",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote raw_dm (5 rows, 4 columns).",
+    "NOTE: Wrote adlb (10 rows, 8 columns).",
+    "NOTE: Table advs2 created.",
+    "NOTE: Copying DM to XPT (5 observations)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
